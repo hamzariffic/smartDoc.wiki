@@ -7,3 +7,34 @@
 * **Repository**: Handles data fetching from local databases or remote API using Retrofit for personalized content.
 
 Enhancements: Smooth animations for widget updates, swipe gestures for quick navigation.
+
+
+
+
+# Screen 3
+
+## Health Recommendations
+* **UI Elements**: List of contextual recommendations, Filter options (by health category, severity, etc.), Recommendation detail view.
+* **ViewModel**: Handles the logic for fetching and filtering recommendations based on user's health data.
+* **Repository**: Fetches recommendations either from a local source or a remote server, possibly utilizing an ORM framework for complex queries.
+**Enhancements**: Personalized animations based on the recommendation type, interactive elements for user feedback (like, dismiss).
+
+
+# Screen 4
+
+## Data Exchange via NFC/Bluetooth
+
+* **UI Elements**: Toggle for NFC/Bluetooth mode, Device pairing/listing screen, Transfer history, and Progress indicator for ongoing transfers.
+* **ViewModel**: Manages device connectivity, transfer initiation, and monitoring transfer status.
+* **Repository**: Logs transfer history in the local database and manages connection settings.
+**Enhancements**: Vibrations or sound feedback on successful connections/transfers, visual representation of transfer progress.
+
+# Screen 5
+
+## Settings and Personalization
+
+* **UI Elements**: User profile settings, App theme selection, Notification settings, and Data management options.
+* **ViewModel**: Handles updates to user preferences, theme changes, and notification settings.
+* **Repository**: Stores user preferences locally and ensures these settings are applied across the app.
+
+**Enhancements**: Live preview for theme changes, animated toggles and switches, backup and restore options for user data.
